@@ -1,6 +1,10 @@
 # Aurora Curling · 极光冰壶
 
-一款完整原创的单文件离线冰壶游戏，为 make.fun 免费冰壶游戏悬赏制作。
+[![make.fun · best-curling-game-20261228-2125](https://make.fun/badge/best-curling-game-20261228-2125.svg)](https://make.fun/bounty/best-curling-game-20261228-2125?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+[![rank](https://make.fun/badge/best-curling-game-20261228-2125/zzysakua/aurora-curling/rank.svg)](https://make.fun/bounty/best-curling-game-20261228-2125/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+[![reward](https://make.fun/badge/best-curling-game-20261228-2125/zzysakua/aurora-curling/reward.svg)](https://make.fun/bounty/best-curling-game-20261228-2125?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+
+一款完整原创的单文件离线冰壶游戏，为 [make.fun](https://make.fun/bounty/best-curling-game-20261228-2125) 免费冰壶游戏悬赏制作。运行：`node main.ts` 后打开游戏，或直接用桌面浏览器打开 `game/index.html`。
 
 ## 运行方式
 
